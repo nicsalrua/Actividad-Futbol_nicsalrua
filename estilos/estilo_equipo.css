@@ -1,0 +1,62 @@
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #eaeaea;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TITULO EQUIPO */
+#equipo {
+    background-color: #673ab7;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* ESCUDO */
+#equipo-imagen {
+    height: 120px;
+    margin: 20px 0;
+}
+
+/* ENTRENADOR */
+#entrenador {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* TABLA */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* CABECERA */
+th {
+    background-color: #7e57c2;
+    color: white;
+    padding: 12px;
+    border: 1px solid #5e35b1;
+}
+
+/* FILAS */
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+/* FILAS ALTERNAS */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* EFECTO HOVER */
+tr:hover {
+    background-color: #ede7f6;
+}
